@@ -1,4 +1,4 @@
-Welcome to by github-OEIS wiki!
+# Welcome to by github-OEIS wiki!
 
 In this repo, I put programs and more related to the OEIS:
 * for existing sequences or groups of sequences or not-yet existing sequences:
@@ -19,4 +19,4 @@ Then I started publishing parts of this using github.io pages.
 
 Now I think the Wiki might be the way to go in general, and make individual .gp / .py / .html files only when they are meant to be downloaded.
 
--- MFH, January 2026
+-- MFH, 8.Jan.2026
