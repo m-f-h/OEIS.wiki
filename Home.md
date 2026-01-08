@@ -1,1 +1,1 @@
-Welcome to the OEIS wiki!
+#REDIRECT [[Welcome]]
