@@ -12,4 +12,4 @@ OEIS has quite a few related sequences:
 * COLLATZGAME ([A365328](https://oeis.org/A365328)/[A365329](https://oeis.org/A365329) ~ [A400288](https://oeis.org/A400288)).
 
 For the moment we refer to the above cited pages for more.
-Eventually, we will move as much information from elsewhere to here.
+Eventually, we will move to here as much information from elsewhere, in particular what's on my GitHub page [m-f-h.github.io/OEIS/FRACTRAN](http://m-f-h.github.io/OEIS/FRACTRAN) (cf. [`/OEIS/A202138...FRACTRAN programs.md`](/m-f-h/OEIS/blob/main/A202138%20etc.%20-%20FRACTRAN%20programs.md)
