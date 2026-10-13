@@ -25,3 +25,5 @@ and will make individual .gp / .py / .html files only when they are meant to be 
 in particular for .html, .css, .js, .svg, .pgn ... files, if they are to be accessed from "outside" though their github.io/repo/filename URL).
 
 -- MFH, 8.Jan.2026
+
+PS: see also [the wiki in my /math-fun repo](/m-f-h/math-fun/wiki) [link added 13.10.2026]
